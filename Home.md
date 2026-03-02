@@ -20,9 +20,27 @@
 
 # Use Case(s)
 
-  - How users interact with the program
-  - ## TODO: ADD USE CASES
-    - ### Under each use case on the main wiki page, the corresponding functional and non-functional requirements are listed with links
+  - ## Use Case 1: Shopping
+    - ### Description
+      - Emma will use the following (non) functional requirements of this application while shopping at the grocery store
+    - ### Functional Requirement(s)
+      - #[FR1]
+      - ...
+      - #[FRX]
+  - ## Use Case 2: Cooking
+    - ### Description
+      - Emma will use the following (non) functional requirements of this application while cooking at home
+    - ### Functional Requirement(s)
+      - #[FR1]
+      - ...
+      - #[FRX]
+  - ## Use Case 3: Management
+    - ### Description
+      - Emma will use the following (non) functional requirements of this application while managing application data
+    - ### Functional Requirement(s)
+      - #[FR1]
+      - ...
+      - #[FRX]
 
-Functional: What the application must do (features, functions, buttons, etc)
-Non functional: How the application must do it (respond within 2 seconds, must be easy to use, etc)
+Functional Requirements: What the application must do (features, functions, buttons, etc)
+Non functional Requirements: How the application must do it (respond within 2 seconds, must be easy to use, etc)
