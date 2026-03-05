@@ -85,6 +85,13 @@
 
 # Constraints
 
+  - The UI will be console-based.
+  - You have to use dotnet latest version
+
 # Prototype
 
+TODO: Add excalidraw drawing of application
+
 # Prioritization
+
+TODO: Describe prioritization
