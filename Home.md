@@ -25,7 +25,6 @@
       - Emma will use the following (non) functional requirements of this application while shopping at the grocery store
     - ### Functional Requirement(s)
       - [Add The Ability To List Current Ingredient Stock(s)](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/20)
-      - [Add The Ability To Clear Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/12)
       - [Add The Ability To Display Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/10)
       - [Add The Ability To Mark Off A Grocery List Item](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/9)
   - ## Use Case 2: Cooking
@@ -39,11 +38,13 @@
       - [Add The Ability To Search For Recipes](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/3)
   - ## Use Case 3: Meal Planning
     - ### Description
+      - Emma will use the following (non) functional requirements of this application while meal planning
     - ### Functional Requirement(s)
       - [Add The Ability To Clear Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/12)
       - [Add The Ability To Add An Item To The Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/8)
   - ## Use Case 4: Inventory Management
     - ### Description
+      - Emma will use the following (non) functional requirements of this application while managing ingredient inventory after returning from the grocery store
     - ### Functional Requirement(s)
       - [Add The Ability To Add To An Ingredient's Inventory](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/18)
       - [Add The Ability To Add A New Ingredient To Inventory](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/21)
