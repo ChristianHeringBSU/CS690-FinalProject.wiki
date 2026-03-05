@@ -15,8 +15,8 @@
 
   - Emma will have a centralized repository of recepies
   - Emma will have a centralized repository of ingredient substitutions
-  - Emma will have a centralized repository of grocery lists
-  - Emma will have a centralized ledger of ingredient inventories
+  - Emma will have a centralized grocery list
+  - Emma will have a centralized ledger of ingredient inventory
 
 # Use Case(s)
 
@@ -24,23 +24,39 @@
     - ### Description
       - Emma will use the following (non) functional requirements of this application while shopping at the grocery store
     - ### Functional Requirement(s)
-      - #[FR1]
-      - ...
-      - #[FRX]
+      - [Add The Ability To List Current Ingredient Stock(s)](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/20)
+      - [Add The Ability To Clear Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/12)
+      - [Add The Ability To Delete A Grocery List Item](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/11)
+      - [Add The Ability To Display Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/10)
+      - [Add The Ability To Mark Off A Grocery List Item](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/9)
+      - [Add The Ability To Add An Item To The Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/8)
+      - [Make Application Launch To Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/2)
+      - [Create Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/1)
   - ## Use Case 2: Cooking
     - ### Description
       - Emma will use the following (non) functional requirements of this application while cooking at home
     - ### Functional Requirement(s)
-      - #[FR1]
-      - ...
-      - #[FRX]
+      - [Add The Ability To List Current Ingredient Stock(s)](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/20)
+      - [Add The Ability To Remove An Ingredient's Current Stock](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/19)
+      - [Add The Ability To Search Substitutions](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/16)
+      - [Add The Ability To Add An Item To The Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/8)
+      - [Add The Ability To Search For Recipes](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/3)
+      - [Make Application Launch To Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/2)
+      - [Create Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/1)
   - ## Use Case 3: Management
     - ### Description
       - Emma will use the following (non) functional requirements of this application while managing application data
     - ### Functional Requirement(s)
-      - #[FR1]
-      - ...
-      - #[FRX]
-
-Functional Requirements: What the application must do (features, functions, buttons, etc)
-Non functional Requirements: How the application must do it (respond within 2 seconds, must be easy to use, etc)
+      - [Add The Ability To Add A New Ingredient To Inventory](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/21)
+      - [Add The Ability To Remove An Ingredient's Current Stock](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/19)
+      - [Add The Ability To Add To An Ingredient's Inventory](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/18)
+      - [Add The Ability To Delete Substitutions](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/15)
+      - [Add The Ability To Add Substitutions](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/14)
+      - [Add The Ability To Clear Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/12)
+      - [Add The Ability To Delete A Grocery List Item](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/11)
+      - [Add The Ability To Add An Item To The Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/8)
+      - [Add The Ability To Delete A Recipe](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/6)
+      - [Add The Ability To Edit A Recipe](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/5)
+      - [Add The Ability To Add A Recipe](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/4)
+      - [Make Application Launch To Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/2)
+      - [Create Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/1)
