@@ -94,4 +94,4 @@ TODO: Add excalidraw drawing of application
 
   - Menu items are the highest priority to allow Emma time to learn how the application will function.
   - Functional items are medium priority to allow Emma to use features as they come out.
-  - Editing and deleting existing entries is considered low priority.
+  - Editing and deleting existing entries is considered low priority because Emma does not readily need these features.
