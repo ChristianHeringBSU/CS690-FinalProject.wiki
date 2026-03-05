@@ -22,7 +22,7 @@
 
   - ## Use Case 1: Shopping
     - ### Description
-      - Emma will use the following (non) functional requirements of this application while shopping at the grocery store
+      - Emma will use the following requirements of this application while shopping at the grocery store
     - ### Functional Requirement(s)
       - [Add The Ability To List Current Ingredient Stock(s)](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/20)
       - [Add The Ability To Display Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/10)
@@ -33,7 +33,7 @@
       - [Sub Command Return Time Limit](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/24)
   - ## Use Case 2: Cooking
     - ### Description
-      - Emma will use the following (non) functional requirements of this application while cooking at home
+      - Emma will use the following requirements of this application while cooking at home
     - ### Functional Requirement(s)
       - [Add The Ability To List Current Ingredient Stock(s)](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/20)
       - [Add The Ability To Remove An Ingredient's Current Stock](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/19)
@@ -45,7 +45,7 @@
       - [Sub Command Return Time Limit](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/24)
   - ## Use Case 3: Meal Planning
     - ### Description
-      - Emma will use the following (non) functional requirements of this application while meal planning
+      - Emma will use the following requirements of this application while meal planning
     - ### Functional Requirement(s)
       - [Add The Ability To Clear Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/12)
       - [Add The Ability To Delete A Grocery List Item](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/11)
@@ -57,7 +57,7 @@
       - [Sub Command Return Time Limit](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/24)
   - ## Use Case 4: Inventory Management
     - ### Description
-      - Emma will use the following (non) functional requirements of this application while managing ingredient inventory after returning from the grocery store
+      - Emma will use the following requirements of this application while managing ingredient inventory after returning from the grocery store
     - ### Functional Requirement(s)
       - [Add The Ability To Add To An Ingredient's Inventory](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/18)
       - [Add The Ability To Add A New Ingredient To Inventory](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/21)
@@ -67,7 +67,7 @@
       - [Sub Command Return Time Limit](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/24)
   - ## Use Case 5: Application Management
     - ### Description
-      - Emma will use the following (non) functional requirements of this application while managing application data
+      - Emma will use the following requirements of this application while managing application data
     - ### Functional Requirement(s)
       - [Add The Ability To Remove An Ingredient's Current Stock](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/19)
       - [Add The Ability To Delete Substitutions](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/15)
