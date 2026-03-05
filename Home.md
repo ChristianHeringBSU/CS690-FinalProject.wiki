@@ -11,12 +11,9 @@
   - ## Evening
     - As Emma reflects on her day, she feels proud of the cake she baked but frustrated by how much effort it took to find and organize her recipes. “If I could manage my recipes and grocery lists in one place, cooking would be so much more enjoyable,” she resolves.
 
-# Business Requirements
+# Business Requirement
 
-  - Emma will have a centralized repository of recipes
-  - Emma will have a centralized repository of ingredient substitutions
-  - Emma will have a centralized grocery list
-  - Emma will have a centralized ledger of ingredient inventory
+  - Emma wants us to write a program that keeps track of her grocery list, a repository of recipes and ingredient substitutions, as well as her ingredient inventory.
 
 # Use Case(s)
 
