@@ -40,6 +40,7 @@
       - Emma will use the following (non) functional requirements of this application while meal planning
     - ### Functional Requirement(s)
       - [Add The Ability To Clear Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/12)
+      - [Add The Ability To Delete A Grocery List Item](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/11)
       - [Add The Ability To Add An Item To The Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/8)
   - ## Use Case 4: Inventory Management
     - ### Description
@@ -55,10 +56,15 @@
       - [Add The Ability To Delete Substitutions](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/15)
       - [Add The Ability To Add Substitutions](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/14)
       - [Add The Ability To Clear Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/12)
-      - [Add The Ability To Delete A Grocery List Item](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/11)
       - [Add The Ability To Add An Item To The Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/8)
       - [Add The Ability To Delete A Recipe](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/6)
       - [Add The Ability To Edit A Recipe](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/5)
       - [Add The Ability To Add A Recipe](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/4)
       - [Make Application Launch To Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/2)
       - [Create Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/1)
+
+# Constraints
+
+# Prototype
+
+# Prioritization
