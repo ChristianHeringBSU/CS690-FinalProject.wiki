@@ -13,7 +13,7 @@
 
 # Business Requirements
 
-  - Emma will have a centralized repository of recepies
+  - Emma will have a centralized repository of recipes
   - Emma will have a centralized repository of ingredient substitutions
   - Emma will have a centralized grocery list
   - Emma will have a centralized ledger of ingredient inventory
@@ -27,6 +27,10 @@
       - [Add The Ability To List Current Ingredient Stock(s)](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/20)
       - [Add The Ability To Display Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/10)
       - [Add The Ability To Mark Off A Grocery List Item](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/9)
+    - ### Non-Functional Requirement(s)
+      - []()
+      - []()
+      - []()
   - ## Use Case 2: Cooking
     - ### Description
       - Emma will use the following (non) functional requirements of this application while cooking at home
@@ -35,6 +39,10 @@
       - [Add The Ability To Remove An Ingredient's Current Stock](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/19)
       - [Add The Ability To Search Substitutions](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/16)
       - [Add The Ability To Search For Recipes](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/3)
+    - ### Non-Functional Requirement(s)
+      - []()
+      - []()
+      - []()
   - ## Use Case 3: Meal Planning
     - ### Description
       - Emma will use the following (non) functional requirements of this application while meal planning
@@ -42,12 +50,20 @@
       - [Add The Ability To Clear Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/12)
       - [Add The Ability To Delete A Grocery List Item](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/11)
       - [Add The Ability To Add An Item To The Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/8)
+    - ### Non-Functional Requirement(s)
+      - []()
+      - []()
+      - []()
   - ## Use Case 4: Inventory Management
     - ### Description
       - Emma will use the following (non) functional requirements of this application while managing ingredient inventory after returning from the grocery store
     - ### Functional Requirement(s)
       - [Add The Ability To Add To An Ingredient's Inventory](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/18)
       - [Add The Ability To Add A New Ingredient To Inventory](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/21)
+    - ### Non-Functional Requirement(s)
+      - []()
+      - []()
+      - []()
   - ## Use Case 5: Application Management
     - ### Description
       - Emma will use the following (non) functional requirements of this application while managing application data
@@ -62,6 +78,10 @@
       - [Add The Ability To Add A Recipe](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/4)
       - [Make Application Launch To Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/2)
       - [Create Main Menu](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/1)
+    - ### Non-Functional Requirement(s)
+      - []()
+      - []()
+      - []()
 
 # Constraints
 
