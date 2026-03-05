@@ -34,7 +34,6 @@
       - [Add The Ability To List Current Ingredient Stock(s)](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/20)
       - [Add The Ability To Remove An Ingredient's Current Stock](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/19)
       - [Add The Ability To Search Substitutions](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/16)
-      - [Add The Ability To Add An Item To The Grocery List](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/8)
       - [Add The Ability To Search For Recipes](https://github.com/ChristianHeringBSU/CS690-FinalProject/issues/3)
   - ## Use Case 3: Meal Planning
     - ### Description
