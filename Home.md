@@ -88,7 +88,7 @@
 
 # Prototype
 
-TODO: Add excalidraw drawing of application
+![CS690-FinalProjectPrototype](https://github.com/user-attachments/assets/0d1d0e0d-a3d3-45a5-9a7e-22dc4a8cb01f)
 
 # Prioritization
 
