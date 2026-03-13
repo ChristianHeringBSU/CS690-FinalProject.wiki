@@ -13,7 +13,7 @@
 
 # Business Requirement
 
-  - Emma wants us to write a program that keeps track of her grocery list, a repository of recipes and ingredient substitutions, as well as her ingredient inventory.
+  - Emma wants us to write a program that keeps track of her grocery list, her ingredient inventory, as well as a repository of recipes and ingredient substitutions.
 
 # Use Case(s)
 
