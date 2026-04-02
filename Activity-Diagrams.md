@@ -8,6 +8,22 @@ Activity diagrams are arranged in a heiarchy according to the actual design of t
 
 <img width="800" height="665" alt="menu_recipe" src="https://github.com/user-attachments/assets/2c8ed9e8-a89f-4c24-94b4-38f11b2723ff" />
 
+## Recipe Menu - Search For A Recipe
+
+<img width="1030" height="383" alt="recipe_search" src="https://github.com/user-attachments/assets/355b8ec1-290c-4e6b-8a9f-db7ddcf5ca4c" />
+
+## Recipe Menu - Add A Recipe
+
+<img width="1357" height="355" alt="recipe_add" src="https://github.com/user-attachments/assets/85c95a88-f8f9-40f5-b782-a38d453c5524" />
+
+## Recipe Menu - Edit A Recipe
+
+<img width="1052" height="353" alt="recipe_edit" src="https://github.com/user-attachments/assets/d6f685b0-bd9e-4807-9f3a-3190239e7106" />
+
+## Recipe Menu - Delete A Recipe
+
+<img width="1065" height="373" alt="recipe_delete" src="https://github.com/user-attachments/assets/4d5418d7-0f6d-4ea6-902d-41401f3ca323" />
+
 # Grocery List Menu
 
 <img width="782" height="809" alt="menu_grocery" src="https://github.com/user-attachments/assets/fe3f5f68-9847-401e-b0a8-4917a2d55e95" />
