@@ -1,4 +1,4 @@
-Activity diagrams are arranged in a heiarchy according to the actual design of the application's menu system. These intentionally do not closely follow the defined use cases in the wiki, as doing so creates large amounts of repetition due to the additional use cases being made up "meta" use cases with no additional functionality. (Final requires 5 use cases) Below is the main activity diagram along with all sub diagrams.
+Activity diagrams are arranged in a heiarchy according to the actual design of the application's menu system. These do not closely follow the defined use cases in the wiki, as doing so creates large amounts of repetition. Below is the main activity diagram along with all sub diagrams.
 
 # Main Menu
 
