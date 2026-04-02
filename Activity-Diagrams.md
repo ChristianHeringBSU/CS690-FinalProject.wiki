@@ -28,23 +28,23 @@ Activity diagrams are arranged in a heiarchy according to the actual design of t
 
 <img width="782" height="809" alt="menu_grocery" src="https://github.com/user-attachments/assets/fe3f5f68-9847-401e-b0a8-4917a2d55e95" />
 
-# Grocery List Menu - Add Item To Grocery List
+## Grocery List Menu - Add Item To Grocery List
 
 <img width="724" height="389" alt="grocery_add" src="https://github.com/user-attachments/assets/2de75999-84eb-4047-b126-c65357cabc08" />
 
-# Grocery List Menu - Mark Item On Grocery List
+## Grocery List Menu - Mark Item On Grocery List
 
 <img width="963" height="404" alt="grocery_mark" src="https://github.com/user-attachments/assets/5cde61b2-f92c-46cb-9795-9c15bb6ea86b" />
 
-# Grocery List Menu - Display Grocery List
+## Grocery List Menu - Display Grocery List
 
 <img width="581" height="194" alt="grocery_list" src="https://github.com/user-attachments/assets/0a247817-0b70-4356-b4d0-554577fd3ef2" />
 
-# Grocery List Menu - Delete Item On Grocery List
+## Grocery List Menu - Delete Item On Grocery List
 
 <img width="1067" height="404" alt="grocery_delete" src="https://github.com/user-attachments/assets/15fca636-b178-4ebb-9a61-54d9bc5b124c" />
 
-# Grocery List Menu - Clear Grocery List
+## Grocery List Menu - Clear Grocery List
 
 <img width="543" height="188" alt="grocery_clear" src="https://github.com/user-attachments/assets/88d22196-da71-44f3-bd68-b8624f7031bc" />
 
