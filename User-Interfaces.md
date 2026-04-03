@@ -48,9 +48,36 @@ Here are the user interface templates for each instance of the activity diagram.
 
 ![menu_selectfromtable](https://github.com/user-attachments/assets/5fd823d5-a018-4e64-af9e-b69be9a3da6d)
 
-## Grocery List Menu - 
+## Grocery List Menu - Display Grocery List
+
+![menu_grocery_display_list](https://github.com/user-attachments/assets/20fb035c-f3bc-47f8-9066-73934ed90fb6)
+
+# Ingredient Substitution Menu
+
+![menu_ingredientsubstitutions](https://github.com/user-attachments/assets/de9c2423-72a8-425e-95b9-ab370945669f)
+
+## Ingredient Substitution Menu - Get Ingredient To Be Replaced
+
+![menu_ing-substitution](https://github.com/user-attachments/assets/88e3fe7d-0644-4357-8eaa-e6bc06bc3a45)
+
+## Ingredient Substitution Menu - Get Substitution
+
+![menu_substitution](https://github.com/user-attachments/assets/62539733-1960-4815-aeee-ccad467d7946)
+
+## Ingredient Substitution Menu - 
 
 
-## Grocery List Menu - 
+# Inventory Management Menu
+
+![menu_inventory_management](https://github.com/user-attachments/assets/735733a1-6361-4d9e-ae43-21187524e20f)
+
+## Inventory Management Menu - 
+
+
+## Inventory Management Menu - 
+
+
+## Inventory Management Menu - 
+
 
 
