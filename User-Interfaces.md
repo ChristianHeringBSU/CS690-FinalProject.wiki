@@ -80,7 +80,11 @@ Here are the user interface templates for each instance of the activity diagram.
 
 ![Untitled-2026-03-05-2149(1)](https://github.com/user-attachments/assets/3cd3ca5e-a541-4d9c-ad0a-0ec21a1b667e)
 
-## Inventory Management Menu - 
+## Inventory Management Menu - Display Ingredients
 
+![Untitled-2026-03-05-2149(3)](https://github.com/user-attachments/assets/3b8bcd9a-a91b-49ce-a592-ef7426958d38)
 
+## Inventory Management Menu - Get New Ingredient Name
+
+![Untitled-2026-03-05-2149(4)](https://github.com/user-attachments/assets/4e3a5cbd-a495-4094-a3bf-6720b6641286)
 
