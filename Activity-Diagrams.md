@@ -58,12 +58,28 @@ Activity diagrams are arranged in a heiarchy according to the actual design of t
 
 ## Ingredient Substitution - Delete Substitution
 
-<img width="1055" height="378" alt="substitution_delete" src="https://github.com/user-attachments/assets/ade94010-7b49-49be-ab34-b70c29df667f" />
+<img width="1044" height="406" alt="substitution_delete" src="https://github.com/user-attachments/assets/e837640c-8b92-49dd-b6e7-673e8c1e49ba" />
 
 ## Ingredient Substitution - Search Substitution
 
-<img width="1173" height="371" alt="substitution_search" src="https://github.com/user-attachments/assets/ac358f57-689d-4fef-a2f5-6c0d8602f18f" />
+<img width="1196" height="387" alt="substitution_search" src="https://github.com/user-attachments/assets/c39adfd5-d354-4bf1-9580-6f02d72d59fe" />
 
 # Inventory Management Menu
 
 <img width="759" height="657" alt="menu_ingredient" src="https://github.com/user-attachments/assets/e7ef4a4d-3074-4185-a06d-937df29e8a57" />
+
+## Inventory Management - Add To Ingredient's Stock
+
+<img width="1219" height="438" alt="inventorymanagement_add" src="https://github.com/user-attachments/assets/cc4f21e4-ce7f-4b8e-88be-48d9a08422fc" />
+
+## Inventory Management - Remove From Ingredient's Stock
+
+<img width="1209" height="415" alt="inventorymanagement_remove" src="https://github.com/user-attachments/assets/dfc63d46-f7ba-4e06-bbe5-e9af71c2daa1" />
+
+## Inventory Management - List Ingredients
+
+<img width="715" height="264" alt="inventorymanagement_list" src="https://github.com/user-attachments/assets/c4cb362d-4cbd-4952-8b62-3eff7e7455a7" />
+
+## Inventory Management - Add new Ingredient
+
+<img width="864" height="416" alt="inventorymanagement_add_new" src="https://github.com/user-attachments/assets/ac059896-4caa-41c6-a882-72f459f07712" />
