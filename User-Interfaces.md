@@ -36,6 +36,21 @@ Here are the user interface templates for each instance of the activity diagram.
 
 ![menu_prompt_recipe_body](https://github.com/user-attachments/assets/20a6b62e-326a-4646-bc6c-a7c7e79f340f)
 
+# Grocery List Menu
 
+![menu_grocerylist](https://github.com/user-attachments/assets/846771fd-5d18-40f0-8f42-2abce6a02d49)
+
+## Grocery List Menu - Add New Item To Grocery List
+
+![menu_grocery_add_new](https://github.com/user-attachments/assets/da026933-c444-4ae8-9e14-bd32f2294d6b)
+
+## Grocery List Menu - Select From Table (Mark and Delete selections)
+
+![menu_selectfromtable](https://github.com/user-attachments/assets/5fd823d5-a018-4e64-af9e-b69be9a3da6d)
+
+## Grocery List Menu - 
+
+
+## Grocery List Menu - 
 
 
