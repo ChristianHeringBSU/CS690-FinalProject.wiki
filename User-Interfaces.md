@@ -58,24 +58,27 @@ Here are the user interface templates for each instance of the activity diagram.
 
 ## Ingredient Substitution Menu - Get Ingredient To Be Replaced
 
-![menu_ing-substitution](https://github.com/user-attachments/assets/88e3fe7d-0644-4357-8eaa-e6bc06bc3a45)
+![menu_sub_replaced](https://github.com/user-attachments/assets/ab1eb23a-3f1d-459c-8b19-5093de5a0b8f)
 
 ## Ingredient Substitution Menu - Get Substitution
 
 ![menu_substitution](https://github.com/user-attachments/assets/62539733-1960-4815-aeee-ccad467d7946)
 
-## Ingredient Substitution Menu - 
+## Ingredient Substitution Menu - Select From Table (Search and Delete operations)
 
+![menu_selectfromtable](https://github.com/user-attachments/assets/8c144e8b-19cc-4a51-817f-089751252ca4)
 
 # Inventory Management Menu
 
 ![menu_inventory_management](https://github.com/user-attachments/assets/735733a1-6361-4d9e-ae43-21187524e20f)
 
-## Inventory Management Menu - 
+## Inventory Management Menu - Search (Add New, Add Stock, and remove operations)
 
+![menu_search](https://github.com/user-attachments/assets/e8651adb-bd46-4e12-96c2-156ca2d0dd0d)
 
-## Inventory Management Menu - 
+## Inventory Management Menu - Take In Amount To Add To Ingredient Stock
 
+![Untitled-2026-03-05-2149(1)](https://github.com/user-attachments/assets/3cd3ca5e-a541-4d9c-ad0a-0ec21a1b667e)
 
 ## Inventory Management Menu - 
 
