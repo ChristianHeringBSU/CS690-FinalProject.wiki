@@ -67,7 +67,7 @@ Below is the main-menu activity diagram along with each of the sub-menu activity
 
 ## Grocery List Menu - Delete Item On Grocery List
 
-<img width="1067" height="404" alt="grocery_delete" src="https://github.com/user-attachments/assets/15fca636-b178-4ebb-9a61-54d9bc5b124c" />
+<img width="992" height="391" alt="grocery_delete" src="https://github.com/user-attachments/assets/b63df2b6-b711-40b8-b328-6f33bbcaf9fd" />
 
 ## Grocery List Menu - Clear Grocery List
 
