@@ -1,0 +1,41 @@
+Here are the user interface templates for each instance of the activity diagram.
+
+# Main Menu
+
+![menu_main](https://github.com/user-attachments/assets/a2ee2c25-f388-409d-a8ea-f3889b5ad6b6)
+
+# Recipe Menu
+
+![menu_recipe](https://github.com/user-attachments/assets/17c0812c-91c1-4b2a-ab47-d18835310e3d)
+
+## Recipe Menu - Search (Search, Edit, and Delete options)
+
+![menu_search](https://github.com/user-attachments/assets/e51a6d9d-0d36-48fe-9507-f2ee003ffddb)
+
+## Recipe Menu - Select From Table (Search, Edit, and Delete options)
+
+![menu_selectfromtable](https://github.com/user-attachments/assets/01952099-901b-4189-8fa3-f48ac0b63e36)
+
+## Recipe Menu - Display Recipe
+
+![menu_display-recipe](https://github.com/user-attachments/assets/9014725c-8c29-4b7d-a714-1c1f70eb7332)
+
+## Recipe Menu - Enter Recipe Title
+
+![menu_prompt_title](https://github.com/user-attachments/assets/2b7a4cde-3f57-4bab-a93c-7725dce5522a)
+
+## Recipe Menu - Enter Ingredient
+
+![menu_ingredient](https://github.com/user-attachments/assets/66156d19-4089-4690-9feb-70a5ad75de18)
+
+## Recipe Menu - Enter Ingredient Amount
+
+![menu_prompt_amount](https://github.com/user-attachments/assets/d51d6bd6-4920-4e3b-96f5-b8734140e0ff)
+
+## Recipe Menu - Enter Recipe Body Prompt
+
+![menu_prompt_recipe_body](https://github.com/user-attachments/assets/20a6b62e-326a-4646-bc6c-a7c7e79f340f)
+
+
+
+
