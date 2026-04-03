@@ -52,6 +52,18 @@ Activity diagrams are arranged in a heiarchy according to the actual design of t
 
 <img width="776" height="534" alt="menu_substitutions" src="https://github.com/user-attachments/assets/036e84ef-f748-4dfd-acb1-2e5421ca4f0c" />
 
+## Ingredient Substitution - Add Substitution
+
+<img width="1221" height="415" alt="substitution_add" src="https://github.com/user-attachments/assets/db3c5899-0532-4738-9234-4b1b6f843462" />
+
+## Ingredient Substitution - Delete Substitution
+
+<img width="1055" height="378" alt="substitution_delete" src="https://github.com/user-attachments/assets/ade94010-7b49-49be-ab34-b70c29df667f" />
+
+## Ingredient Substitution - Search Substitution
+
+<img width="1173" height="371" alt="substitution_search" src="https://github.com/user-attachments/assets/ac358f57-689d-4fef-a2f5-6c0d8602f18f" />
+
 # Inventory Management Menu
 
 <img width="759" height="657" alt="menu_ingredient" src="https://github.com/user-attachments/assets/e7ef4a4d-3074-4185-a06d-937df29e8a57" />
