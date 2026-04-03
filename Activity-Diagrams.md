@@ -1,27 +1,27 @@
 Activity diagrams are arranged in a hierarchy according to the design of the application's menu system. They do not follow the use cases in the wiki, as doing so would create large amounts of duplication. Here's how each of the use cases map to the menu system:
 
-* use case 1: shopping
-    * main menu
-        * grocery menu
-        * inventory menu
-* use case 2: cooking
-    * main menu
-        * recipe menu
-        * inventory menu
-        * substitution menu
-* use case 3: meal planning
-    * main menu
-        * grocery menu
-        * recipe menu
-* use case 4: inventory management
-    * main menu
-        * inventory menu
-* use case 5: application management
-    * main menu
-        * recipe menu
-        * inventory menu
-        * substitution menu
-        * grocery menu
+* Use Case 1: Shopping
+    * Main Menu
+        * Grocery Menu
+        * Inventory Menu
+* Use Case 2: Cooking
+    * Main Menu
+        * Recipe Menu
+        * Inventory Menu
+        * Substitution Menu
+* Use Case 3: Meal Planning
+    * Main Menu
+        * Grocery Menu
+        * Recipe Menu
+* Use Case 4: Inventory Management
+    * Main Menu
+        * Inventory Menu
+* Use Case 5: Application Management
+    * Main Menu
+        * Recipe Menu
+        * Inventory Menu
+        * Substitution Menu
+        * Grocery Menu
 
 Below is the main-menu activity diagram along with each of the sub-menu activity diagrams.
 
