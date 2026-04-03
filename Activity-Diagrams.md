@@ -15,7 +15,7 @@ Activity diagrams are arranged in a hierarchy according to the design of the app
         * recipe menu
 * use case 4: inventory management
     * main menu
-    * inventory menu
+        * inventory menu
 * use case 5: application management
     * main menu
         * recipe menu
