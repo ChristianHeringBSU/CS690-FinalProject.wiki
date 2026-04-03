@@ -83,7 +83,7 @@ Below is the main-menu activity diagram along with each of the sub-menu activity
 
 ## Ingredient Substitution - Delete Substitution
 
-<img width="1044" height="406" alt="substitution_delete" src="https://github.com/user-attachments/assets/e837640c-8b92-49dd-b6e7-673e8c1e49ba" />
+<img width="1047" height="408" alt="substitution_delete" src="https://github.com/user-attachments/assets/f859e201-0eb0-4c80-88b8-962862035785" />
 
 ## Ingredient Substitution - Search Substitution
 
