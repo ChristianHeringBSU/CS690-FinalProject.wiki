@@ -72,7 +72,7 @@ Here are the user interface templates for each instance of the activity diagram.
 
 ![menu_inventory_management](https://github.com/user-attachments/assets/735733a1-6361-4d9e-ae43-21187524e20f)
 
-## Inventory Management Menu - Search (Add New, Add Stock, and remove operations)
+## Inventory Management Menu - Search (Add Stock, and Remove Stock operations)
 
 ![menu_search](https://github.com/user-attachments/assets/e8651adb-bd46-4e12-96c2-156ca2d0dd0d)
 
