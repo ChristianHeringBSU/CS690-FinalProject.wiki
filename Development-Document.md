@@ -3,7 +3,7 @@ These instructions are for GNU/Linux systems, Windows/Mac/*BSD instructions may 
 # Install Required Software
   - Install .NET SDK from [here](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or your OS's package manager
   - Install git from your OS's package manager [examples](https://git-scm.com/install/linux)
-# Clone CS690-FinalProject Into ~
+# Cloning the Repository
   - Execute the following command:
     - ```git clone https://github.com/ChristianHeringBSU/CS690-FinalProject.git ch_cs690_final && cd ch_cs690_final```
 # Running The Project
