@@ -5,7 +5,7 @@ These instructions are for GNU/Linux systems, Windows/Mac/*BSD instructions may 
   - Install git from your OS's package manager [examples](https://git-scm.com/install/linux)
 # Clone CS690-FinalProject Into ~
   - Execute the following command:
-    - ```git clone https://github.com/ChristianHeringBSU/CS690-FinalProject.git ~/ch_cs690_final && cd ch_cs690_final```
+    - ```git clone https://github.com/ChristianHeringBSU/CS690-FinalProject.git ch_cs690_final && cd ch_cs690_final```
 # Running The Project
   - Execute the following commands to run the project:
     - First, cd into the source directory:
