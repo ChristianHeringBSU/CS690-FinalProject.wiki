@@ -8,7 +8,7 @@
     - ### Add
       - To add a recipe, go to Recipe -> Add A Recipe, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#recipe-menu---add-a-recipe)
     - ### Edit
-      - To edit a recipe, go to Recipe -> Edit A Recipe, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#recipe-menu---edit-a-recipe)
+      - To edit a recipe, go to Recipe -> Edit A Recipe, then follow the prompts. This function requires the user to open a text file in an external text editor due to a issue in .NET. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#recipe-menu---edit-a-recipe)
     - ### Delete
       - To delete a recipe, go to Recipe -> Add A Recipe, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#recipe-menu---delete-a-recipe)
     - ### Search
