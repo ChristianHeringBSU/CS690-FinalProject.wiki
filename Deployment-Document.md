@@ -1,7 +1,7 @@
 This deployment document is intended for users of GNU/Linux systems. Mac/Windows/*BSD users may need to alter these instructions or compile the application from source.
 
 # Download the latest release
-  - Go to the [releases page](https://github.com/ChristianHeringBSU/CS690-FinalProject/releases) and download the lastest release binary.
+  - Go to the [releases page](https://github.com/ChristianHeringBSU/CS690-FinalProject/releases) and download the lastest release archive.
 # Decompress Binary Archive
   - ```tar -xzf cs690-final-project.tar.gz```
   - cd into your OS's directory. In this case, we cd into the directory holding the linux binary
