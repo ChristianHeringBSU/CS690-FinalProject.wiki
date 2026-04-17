@@ -3,6 +3,7 @@ This deployment document is intended for users of GNU/Linux systems. Mac/Windows
 # Download the latest release
   - Go to the [releases page](https://github.com/ChristianHeringBSU/CS690-FinalProject/releases) and download the lastest release archive.
 # Decompress Binary Archive
+  - If you don't already have tar, install it. [Installation Instructions](https://www.gnu.org/software/tar/)
   - ```tar -xzf cs690-final-project.tar.gz```
   - cd into your OS's directory. In this case, we cd into the directory holding the linux binary
     - ```cd bin/Debug/net10.0/linux-x64```
