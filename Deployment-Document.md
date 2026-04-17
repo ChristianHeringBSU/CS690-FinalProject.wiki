@@ -1,4 +1,4 @@
-This deployment document is intended for users of GNU/Linux systems. Mac/Windows/*BSD users may need to alter these instructions or compile the application from source.
+This deployment document is intended for users of GNU/Linux systems. Mac/Windows/*BSD users may need to alter these instructions or compile the application from source. See Development Documentation page for more details.
 
 # Download the latest release
   - Go to the [releases page](https://github.com/ChristianHeringBSU/CS690-FinalProject/releases) and download the lastest release archive.
