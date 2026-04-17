@@ -3,9 +3,10 @@ This deployment document is intended for users of GNU/Linux systems. Mac/Windows
 # Download the latest release
   - Go to the [releases page](https://github.com/ChristianHeringBSU/CS690-FinalProject/releases) and download the lastest release binary.
 # Decompress Binary Archive
-  - ```tar -xzf cs690-final-project.tar.bz```
-  - ```cd cs690-final-project-binary```
+  - ```tar -xzf cs690-final-project.tar.gz```
+  - cd into your OS's directory. In this case, we cd into the directory holding the linux binary
+    - ```cd bin/Debug/net10.0/linux-x64```
 # Mark as executable if needed
-  - ```chmod +x cs690-final-project-binary```
+  - ```chmod +x cs690_final_project_source```
 # Run the application
-  - ```./cs690-final-project-binary```
+  - ```./cs690_final_project_source```
