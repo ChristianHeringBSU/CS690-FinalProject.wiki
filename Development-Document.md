@@ -15,6 +15,7 @@ These instructions are for GNU/Linux systems, Windows/Mac/*BSD instructions may 
 # Release
   - To build the app for release, do the following:
     - ```dotnet build --sc --os win && dotnet build --sc --os linux && dotnet build --sc --os osx```
+    - ```cp *.json bin/Debug/net10.0/linux-x64 && cp *.json bin/Debug/net10.0/win-x64 && cp *.json bin/Debug/net10.0/osx-x64```
     - ```tar -czvf cs690-final-project.tar.gz bin/Debug/net10.0/linux-x64 bin/Debug/net10.0/win-x64 bin/Debug/net10.0/osx-x64```
 # Pushing Changes Upstream
   - Follow standard git documentation for making a PR to a branch. Sending diff's via email are also accepted.
