@@ -14,6 +14,28 @@
     - ### Search
       - To search for a recipe, go to Recipe -> Search For A Recipe, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#recipe-menu---search-for-a-recipe)
 
+  - ## Grocery List
+
+    - ### Add Item To Grocery List
+      - To add an item to the grocery list, go to Grocery List -> Add Item To Grocery List, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#grocery-list-menu---add-item-to-grocery-list)
+    - ### Mark Item On Grocery List
+      - To mark an item that's already on the grocery list, go to Grocery List -> Mark Item On Grocery List, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#grocery-list-menu---mark-item-on-grocery-list)
+    - ### Display Grocery List
+      - To display the current grocery list, go to Grocery List -> Display Grocery List, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#grocery-list-menu---display-grocery-list)
+    - ### Delete Item On Grocery List
+      - To delete an item on the grocery list, go to Grocery List -> Delete Item On Grocery List, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#grocery-list-menu---delete-item-on-grocery-list)
+    - ### Clear Grocery List
+      - To clear all marked(!) items off the grocery list, go to Grocery List -> Clear Grocery List, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#grocery-list-menu---clear-grocery-list)
+
+  - ## Ingredient Substitutions
+
+    - ### Add Substitution
+      - In order to add a substitution to our ingredient substitution list, go to Ingredient Substitutions -> Add Substitution, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#ingredient-substitution---add-substitution)
+    - ### Delete Substitution
+      - To delete an ingredient substitution from the ingredient substitution list, go to Ingredient Substitutions -> Delete Substitution, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#ingredient-substitution---delete-substitution)
+    - ### Search Substitutions
+      - To search for an ingredient substitution, go to Ingredient Substitutions -> Search Substitutions, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#ingredient-substitution---search-substitution)
+
   - ## Ingredient/Inventory Management
     - By following the menu system, this application allows you to add and list ingredients as well as add to and remove from their respective stock values. These options can be found under the inventory management menu.
 
