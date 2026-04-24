@@ -22,4 +22,4 @@ This deployment document is intended for users of GNU/Linux systems. Windows ins
     - cd into your OS's directory. In this case, we cd into the directory holding the linux binary
       - ```cd bin\Debug\net10.0\win-x64```
   - ## Run the application
-    - ```./cs690_final_project_source```
+    - ```.\cs690_final_project_source```
