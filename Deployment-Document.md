@@ -1,4 +1,4 @@
-This deployment document is intended for users of GNU/Linux systems. Windows instructions are included below for convenience. Windows/Mac/*BSD users may need to alter these instructions or compile the application from source. See [Development Documentation](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Development-Document) page for more details.
+This deployment document is intended for users of GNU/Linux systems. Windows instructions are also included below for convenience. Mac/*BSD users may need to alter these instructions or compile the application from source. See [Development Documentation](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Development-Document) page for more details.
 
 # GNU/Linux (Recommended)
   - ## Download the latest release
@@ -13,7 +13,7 @@ This deployment document is intended for users of GNU/Linux systems. Windows ins
   - # Run the application
     - ```./cs690_final_project_source```
 
-# Windows
+# Windows 10/11
   - ## Download the latest release
     - Go to the [releases page](https://github.com/ChristianHeringBSU/CS690-FinalProject/releases) and download the lastest release archive.
   - ## Decompress Binary Archive
