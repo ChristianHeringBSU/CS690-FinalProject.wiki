@@ -21,7 +21,7 @@ This deployment document is intended for users of GNU/Linux systems. Windows ins
       - [7-ZIP](https://www.7-zip.org/) can be used to decompress gzipped tarballs.
       - The official [GNU Tar](https://www.gnu.org/software/tar/) could also be used but is more complicated to install on Windows systems
         - ```tar -xzf cs690-final-project.tar.gz```
-    - cd into your OS's directory. In this case, we cd into the directory holding the linux binary
+    - cd into your OS's directory. In this case, we cd into the directory holding the Windows binary
       - ```cd bin\Debug\net10.0\win-x64```
   - ## Run the application
     - ```.\cs690_final_project_source```
