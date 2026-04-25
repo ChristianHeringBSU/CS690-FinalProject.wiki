@@ -17,8 +17,10 @@ This deployment document is intended for users of GNU/Linux systems. Windows ins
   - ## Download the latest release
     - Go to the [releases page](https://github.com/ChristianHeringBSU/CS690-FinalProject/releases) and download the lastest release archive.
   - ## Decompress Binary Archive
-    - If you don't already have tar, install it. [Installation Instructions](https://www.gnu.org/software/tar/)
-      - ```tar -xzf cs690-final-project.tar.gz```
+    - Decompress release archive
+      - [7-ZIP](https://www.7-zip.org/) can be used to decompress gzipped tarballs.
+      - The official [GNU Tar](https://www.gnu.org/software/tar/) could also be used but is more complicated to install on Windows systems
+        - ```tar -xzf cs690-final-project.tar.gz```
     - cd into your OS's directory. In this case, we cd into the directory holding the linux binary
       - ```cd bin\Debug\net10.0\win-x64```
   - ## Run the application
