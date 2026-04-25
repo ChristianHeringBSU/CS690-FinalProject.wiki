@@ -6,7 +6,7 @@
     - By following the menu system, this application allows you to add, edit, delete, and search for your recipes. These options can be found under the recipe menu.
 
     - ### Add
-      - To add a recipe, go to Recipe -> Add A Recipe, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#recipe-menu---add-a-recipe)
+      - To add a recipe, go to Recipe -> Add A Recipe, then follow the prompts. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#recipe-menu---add-a-recipe) Each step asks for different information to fill out all the required fields for our application so read the prompts carefully.
     - ### Edit
       - To edit a recipe, go to Recipe -> Edit A Recipe, then follow the prompts. This function requires the user to open a text file in an external text editor due to a issue in .NET. For more information, see the relevant [activity diagram](https://github.com/ChristianHeringBSU/CS690-FinalProject/wiki/Activity-Diagrams#recipe-menu---edit-a-recipe)
     - ### Delete
