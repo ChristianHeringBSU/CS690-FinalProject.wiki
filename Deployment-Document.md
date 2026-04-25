@@ -16,8 +16,8 @@ This deployment document is intended for users of GNU/Linux systems. Windows® i
 # Windows® 10/11
   - ## Download the latest release
     - Go to the [releases page](https://github.com/ChristianHeringBSU/CS690-FinalProject/releases) and download the lastest release archive.
-  - ## Decompress Binary Archive
-    - Decompress release archive
+  - ## Decompress And Enter Binary Archive
+    - ### Decompress Release Archive
       - [7-ZIP](https://www.7-zip.org/) can be used to decompress gzipped tarballs.
       - The official [GNU Tar](https://www.gnu.org/software/tar/) could also be used but is more complicated to install on Windows® systems
         - ```tar -xzf cs690-final-project.tar.gz```
